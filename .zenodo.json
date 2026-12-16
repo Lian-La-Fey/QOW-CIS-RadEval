@@ -1,0 +1,27 @@
+{
+  "title": "QOW-CIS-RadEval: Code for \"Quantized Open-Weight LLMs and Composition-Invariant Scoring for Radiology Report Evaluation\"",
+  "description": "Code for inference, parsing, scoring (GREEN, CRIMSON, NCS, NCS_pair), statistical analysis and figure generation. The benchmark files contain no report texts; the texts are restored from the original ReXVal (PhysioNet) and MR-RATE (Hugging Face) datasets after access has been obtained.",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Gulmez, Ibrahim",
+      "affiliation": "Department of Computer Engineering, Ankara Yildirim Beyazit University, Ankara, Turkiye",
+      "orcid": "0009-0008-2382-704X"
+    },
+    {
+      "name": "Demirci, M. Fatih",
+      "affiliation": "Department of Computer Engineering, Ankara Yildirim Beyazit University, Ankara, Turkiye",
+      "orcid": "0000-0003-1552-0087"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "radiology report evaluation",
+    "large language models",
+    "LLM-as-a-judge",
+    "open-weight models",
+    "quantization",
+    "Net Concordance Score"
+  ],
+  "access_right": "open"
+}

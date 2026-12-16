@@ -1,0 +1,625 @@
+﻿llm,role,category,n_used,n_parse_failed,value
+GPT-5.6 Sol (run 1),gpt,ReXVal | all | TP_w,200,0.0,121.0
+GPT-5.6 Sol (run 1),gpt,ReXVal | all | TP_pw,200,0.0,85.0
+GPT-5.6 Sol (run 1),gpt,ReXVal | all | C,200,0.0,81.0313492063492
+GPT-5.6 Sol (run 1),gpt,ReXVal | all | FP_w,200,0.0,33.75
+GPT-5.6 Sol (run 1),gpt,ReXVal | all | FN_w,200,0.0,55.5
+GPT-5.6 Sol (run 1),gpt,ReXVal | all | ncs,200,0.0,-0.020214030915480553
+GPT-5.6 Sol (run 1),gpt,ReXVal | positive_only | TP_w,160,0.0,121.0
+GPT-5.6 Sol (run 1),gpt,ReXVal | positive_only | TP_pw,160,0.0,85.0
+GPT-5.6 Sol (run 1),gpt,ReXVal | positive_only | C,160,0.0,81.0313492063492
+GPT-5.6 Sol (run 1),gpt,ReXVal | positive_only | FP_w,160,0.0,33.75
+GPT-5.6 Sol (run 1),gpt,ReXVal | positive_only | FN_w,160,0.0,55.5
+GPT-5.6 Sol (run 1),gpt,ReXVal | positive_only | ncs,160,0.0,-0.020214030915480553
+GPT-5.6 Sol (run 1),gpt,MR-RATE | all | TP_w,200,0.0,275.25
+GPT-5.6 Sol (run 1),gpt,MR-RATE | all | TP_pw,200,0.0,133.41666666666669
+GPT-5.6 Sol (run 1),gpt,MR-RATE | all | C,200,0.0,143.41666597291595
+GPT-5.6 Sol (run 1),gpt,MR-RATE | all | FP_w,200,0.0,323.5
+GPT-5.6 Sol (run 1),gpt,MR-RATE | all | FN_w,200,0.0,419.25
+GPT-5.6 Sol (run 1),gpt,MR-RATE | all | ncs,200,0.0,-0.5985592665351028
+GPT-5.6 Sol (run 1),gpt,MR-RATE | positive_only | TP_w,200,0.0,275.25
+GPT-5.6 Sol (run 1),gpt,MR-RATE | positive_only | TP_pw,200,0.0,133.41666666666669
+GPT-5.6 Sol (run 1),gpt,MR-RATE | positive_only | C,200,0.0,143.41666597291595
+GPT-5.6 Sol (run 1),gpt,MR-RATE | positive_only | FP_w,200,0.0,323.5
+GPT-5.6 Sol (run 1),gpt,MR-RATE | positive_only | FN_w,200,0.0,419.25
+GPT-5.6 Sol (run 1),gpt,MR-RATE | positive_only | ncs,200,0.0,-0.5985592665351028
+GPT-5.6 Sol (run 2),gpt,ReXVal | all | TP_w,200,0.0,120.0
+GPT-5.6 Sol (run 2),gpt,ReXVal | all | TP_pw,200,0.0,82.83333333333334
+GPT-5.6 Sol (run 2),gpt,ReXVal | all | C,200,0.0,78.91071428571429
+GPT-5.6 Sol (run 2),gpt,ReXVal | all | FP_w,200,0.0,32.0
+GPT-5.6 Sol (run 2),gpt,ReXVal | all | FN_w,200,0.0,56.5
+GPT-5.6 Sol (run 2),gpt,ReXVal | all | ncs,200,0.0,-0.027178257393954335
+GPT-5.6 Sol (run 2),gpt,ReXVal | positive_only | TP_w,160,0.0,120.0
+GPT-5.6 Sol (run 2),gpt,ReXVal | positive_only | TP_pw,160,0.0,82.83333333333334
+GPT-5.6 Sol (run 2),gpt,ReXVal | positive_only | C,160,0.0,78.91071428571428
+GPT-5.6 Sol (run 2),gpt,ReXVal | positive_only | FP_w,160,0.0,32.0
+GPT-5.6 Sol (run 2),gpt,ReXVal | positive_only | FN_w,160,0.0,56.5
+GPT-5.6 Sol (run 2),gpt,ReXVal | positive_only | ncs,160,0.0,-0.027178257393954335
+GPT-5.6 Sol (run 2),gpt,MR-RATE | all | TP_w,200,0.0,273.75
+GPT-5.6 Sol (run 2),gpt,MR-RATE | all | TP_pw,200,0.0,135.75
+GPT-5.6 Sol (run 2),gpt,MR-RATE | all | C,200,0.0,145.73739177489176
+GPT-5.6 Sol (run 2),gpt,MR-RATE | all | FP_w,200,0.0,319.25
+GPT-5.6 Sol (run 2),gpt,MR-RATE | all | FN_w,200,0.0,418.5
+GPT-5.6 Sol (run 2),gpt,MR-RATE | all | ncs,200,0.0,-0.5951557093419722
+GPT-5.6 Sol (run 2),gpt,MR-RATE | positive_only | TP_w,200,0.0,273.75
+GPT-5.6 Sol (run 2),gpt,MR-RATE | positive_only | TP_pw,200,0.0,135.75
+GPT-5.6 Sol (run 2),gpt,MR-RATE | positive_only | C,200,0.0,145.73739177489176
+GPT-5.6 Sol (run 2),gpt,MR-RATE | positive_only | FP_w,200,0.0,319.25
+GPT-5.6 Sol (run 2),gpt,MR-RATE | positive_only | FN_w,200,0.0,418.5
+GPT-5.6 Sol (run 2),gpt,MR-RATE | positive_only | ncs,200,0.0,-0.5951557093419722
+GPT-5.6 Sol (run 3),gpt,ReXVal | all | TP_w,200,0.0,118.25
+GPT-5.6 Sol (run 3),gpt,ReXVal | all | TP_pw,200,0.0,81.91666666666667
+GPT-5.6 Sol (run 3),gpt,ReXVal | all | C,200,0.0,77.88701298701298
+GPT-5.6 Sol (run 3),gpt,ReXVal | all | FP_w,200,0.0,33.25
+GPT-5.6 Sol (run 3),gpt,ReXVal | all | FN_w,200,0.0,55.75
+GPT-5.6 Sol (run 3),gpt,ReXVal | all | ncs,200,0.0,-0.034177724165496505
+GPT-5.6 Sol (run 3),gpt,ReXVal | positive_only | TP_w,160,0.0,118.25
+GPT-5.6 Sol (run 3),gpt,ReXVal | positive_only | TP_pw,160,0.0,81.91666666666667
+GPT-5.6 Sol (run 3),gpt,ReXVal | positive_only | C,160,0.0,77.88701298701298
+GPT-5.6 Sol (run 3),gpt,ReXVal | positive_only | FP_w,160,0.0,33.25
+GPT-5.6 Sol (run 3),gpt,ReXVal | positive_only | FN_w,160,0.0,55.75
+GPT-5.6 Sol (run 3),gpt,ReXVal | positive_only | ncs,160,0.0,-0.034177724165496505
+GPT-5.6 Sol (run 3),gpt,MR-RATE | all | TP_w,200,0.0,265.25
+GPT-5.6 Sol (run 3),gpt,MR-RATE | all | TP_pw,200,0.0,131.5
+GPT-5.6 Sol (run 3),gpt,MR-RATE | all | C,200,0.0,140.61632205513786
+GPT-5.6 Sol (run 3),gpt,MR-RATE | all | FP_w,200,0.0,321.0
+GPT-5.6 Sol (run 3),gpt,MR-RATE | all | FN_w,200,0.0,427.0
+GPT-5.6 Sol (run 3),gpt,MR-RATE | all | ncs,200,0.0,-0.6084381939298215
+GPT-5.6 Sol (run 3),gpt,MR-RATE | positive_only | TP_w,200,0.0,265.25
+GPT-5.6 Sol (run 3),gpt,MR-RATE | positive_only | TP_pw,200,0.0,131.5
+GPT-5.6 Sol (run 3),gpt,MR-RATE | positive_only | C,200,0.0,140.61632205513786
+GPT-5.6 Sol (run 3),gpt,MR-RATE | positive_only | FP_w,200,0.0,321.0
+GPT-5.6 Sol (run 3),gpt,MR-RATE | positive_only | FN_w,200,0.0,427.0
+GPT-5.6 Sol (run 3),gpt,MR-RATE | positive_only | ncs,200,0.0,-0.6084381939298215
+GPT-5.6 Sol (mean of runs),gpt,ReXVal | all | TP_w,200,0.0,119.75
+GPT-5.6 Sol (mean of runs),gpt,ReXVal | all | TP_pw,200,0.0,83.25
+GPT-5.6 Sol (mean of runs),gpt,ReXVal | all | C,200,0.0,79.27635882635882
+GPT-5.6 Sol (mean of runs),gpt,ReXVal | all | FP_w,200,0.0,33.0
+GPT-5.6 Sol (mean of runs),gpt,ReXVal | all | FN_w,200,0.0,55.916666666666664
+GPT-5.6 Sol (mean of runs),gpt,ReXVal | all | ncs,200,0.0,-0.027190004158310466
+GPT-5.6 Sol (mean of runs),gpt,ReXVal | positive_only | TP_w,160,0.0,119.75
+GPT-5.6 Sol (mean of runs),gpt,ReXVal | positive_only | TP_pw,160,0.0,83.25
+GPT-5.6 Sol (mean of runs),gpt,ReXVal | positive_only | C,160,0.0,79.27635882635882
+GPT-5.6 Sol (mean of runs),gpt,ReXVal | positive_only | FP_w,160,0.0,33.0
+GPT-5.6 Sol (mean of runs),gpt,ReXVal | positive_only | FN_w,160,0.0,55.916666666666664
+GPT-5.6 Sol (mean of runs),gpt,ReXVal | positive_only | ncs,160,0.0,-0.027190004158310466
+GPT-5.6 Sol (mean of runs),gpt,MR-RATE | all | TP_w,200,0.0,271.4166666666667
+GPT-5.6 Sol (mean of runs),gpt,MR-RATE | all | TP_pw,200,0.0,133.55555555555557
+GPT-5.6 Sol (mean of runs),gpt,MR-RATE | all | C,200,0.0,143.25679326764853
+GPT-5.6 Sol (mean of runs),gpt,MR-RATE | all | FP_w,200,0.0,321.25
+GPT-5.6 Sol (mean of runs),gpt,MR-RATE | all | FN_w,200,0.0,421.5833333333333
+GPT-5.6 Sol (mean of runs),gpt,MR-RATE | all | ncs,200,0.0,-0.6007177232689656
+GPT-5.6 Sol (mean of runs),gpt,MR-RATE | positive_only | TP_w,200,0.0,271.4166666666667
+GPT-5.6 Sol (mean of runs),gpt,MR-RATE | positive_only | TP_pw,200,0.0,133.55555555555557
+GPT-5.6 Sol (mean of runs),gpt,MR-RATE | positive_only | C,200,0.0,143.25679326764853
+GPT-5.6 Sol (mean of runs),gpt,MR-RATE | positive_only | FP_w,200,0.0,321.25
+GPT-5.6 Sol (mean of runs),gpt,MR-RATE | positive_only | FN_w,200,0.0,421.5833333333333
+GPT-5.6 Sol (mean of runs),gpt,MR-RATE | positive_only | ncs,200,0.0,-0.6007177232689656
+Mistral-Small-3.2-24B,open_weight,ReXVal | all | TP_w,200,0.0,92.75
+Mistral-Small-3.2-24B,open_weight,ReXVal | all | TP_pw,200,0.0,84.66666666666667
+Mistral-Small-3.2-24B,open_weight,ReXVal | all | C,200,0.0,80.66666666666666
+Mistral-Small-3.2-24B,open_weight,ReXVal | all | FP_w,200,0.0,38.5
+Mistral-Small-3.2-24B,open_weight,ReXVal | all | FN_w,200,0.0,57.5
+Mistral-Small-3.2-24B,open_weight,ReXVal | all | ncs,200,0.0,-0.06004415011005714
+Mistral-Small-3.2-24B,open_weight,ReXVal | positive_only | TP_w,160,0.0,90.75
+Mistral-Small-3.2-24B,open_weight,ReXVal | positive_only | TP_pw,160,0.0,82.66666666666667
+Mistral-Small-3.2-24B,open_weight,ReXVal | positive_only | C,160,0.0,78.66666666666667
+Mistral-Small-3.2-24B,open_weight,ReXVal | positive_only | FP_w,160,0.0,38.5
+Mistral-Small-3.2-24B,open_weight,ReXVal | positive_only | FN_w,160,0.0,57.5
+Mistral-Small-3.2-24B,open_weight,ReXVal | positive_only | ncs,160,0.0,-0.07139669790233967
+Mistral-Small-3.2-24B,open_weight,MR-RATE | all | TP_w,199,1.0,204.25
+Mistral-Small-3.2-24B,open_weight,MR-RATE | all | TP_pw,199,1.0,176.5
+Mistral-Small-3.2-24B,open_weight,MR-RATE | all | C,199,1.0,169.825
+Mistral-Small-3.2-24B,open_weight,MR-RATE | all | FP_w,199,1.0,156.0
+Mistral-Small-3.2-24B,open_weight,MR-RATE | all | FN_w,199,1.0,239.5
+Mistral-Small-3.2-24B,open_weight,MR-RATE | all | ncs,199,1.0,-0.3651521467271944
+Mistral-Small-3.2-24B,open_weight,MR-RATE | positive_only | TP_w,199,1.0,204.25
+Mistral-Small-3.2-24B,open_weight,MR-RATE | positive_only | TP_pw,199,1.0,176.5
+Mistral-Small-3.2-24B,open_weight,MR-RATE | positive_only | C,199,1.0,169.825
+Mistral-Small-3.2-24B,open_weight,MR-RATE | positive_only | FP_w,199,1.0,156.0
+Mistral-Small-3.2-24B,open_weight,MR-RATE | positive_only | FN_w,199,1.0,239.5
+Mistral-Small-3.2-24B,open_weight,MR-RATE | positive_only | ncs,199,1.0,-0.3651521467271944
+Qwen2.5-14B,open_weight,ReXVal | all | TP_w,200,0.0,103.25
+Qwen2.5-14B,open_weight,ReXVal | all | TP_pw,200,0.0,89.33333333333334
+Qwen2.5-14B,open_weight,ReXVal | all | C,200,0.0,82.71666666666667
+Qwen2.5-14B,open_weight,ReXVal | all | FP_w,200,0.0,32.5
+Qwen2.5-14B,open_weight,ReXVal | all | FN_w,200,0.0,52.75
+Qwen2.5-14B,open_weight,ReXVal | all | ncs,200,0.0,0.021662245800061968
+Qwen2.5-14B,open_weight,ReXVal | positive_only | TP_w,160,0.0,101.5
+Qwen2.5-14B,open_weight,ReXVal | positive_only | TP_pw,160,0.0,87.58333333333334
+Qwen2.5-14B,open_weight,ReXVal | positive_only | C,160,0.0,80.96666666666667
+Qwen2.5-14B,open_weight,ReXVal | positive_only | FP_w,160,0.0,32.5
+Qwen2.5-14B,open_weight,ReXVal | positive_only | FN_w,160,0.0,52.75
+Qwen2.5-14B,open_weight,ReXVal | positive_only | ncs,160,0.0,0.012494422132909497
+Qwen2.5-14B,open_weight,MR-RATE | all | TP_w,198,2.0,354.25
+Qwen2.5-14B,open_weight,MR-RATE | all | TP_pw,198,2.0,294.91666666666663
+Qwen2.5-14B,open_weight,MR-RATE | all | C,198,2.0,285.57738095238096
+Qwen2.5-14B,open_weight,MR-RATE | all | FP_w,198,2.0,127.5
+Qwen2.5-14B,open_weight,MR-RATE | all | FN_w,198,2.0,236.5
+Qwen2.5-14B,open_weight,MR-RATE | all | ncs,198,2.0,-0.09618285183882658
+Qwen2.5-14B,open_weight,MR-RATE | positive_only | TP_w,198,2.0,354.25
+Qwen2.5-14B,open_weight,MR-RATE | positive_only | TP_pw,198,2.0,294.91666666666663
+Qwen2.5-14B,open_weight,MR-RATE | positive_only | C,198,2.0,285.57738095238096
+Qwen2.5-14B,open_weight,MR-RATE | positive_only | FP_w,198,2.0,127.5
+Qwen2.5-14B,open_weight,MR-RATE | positive_only | FN_w,198,2.0,236.5
+Qwen2.5-14B,open_weight,MR-RATE | positive_only | ncs,198,2.0,-0.09618285183882658
+Qwen2.5-32B,open_weight,ReXVal | all | TP_w,200,0.0,120.25
+Qwen2.5-32B,open_weight,ReXVal | all | TP_pw,200,0.0,106.33333333333334
+Qwen2.5-32B,open_weight,ReXVal | all | C,200,0.0,101.09166666666667
+Qwen2.5-32B,open_weight,ReXVal | all | FP_w,200,0.0,40.0
+Qwen2.5-32B,open_weight,ReXVal | all | FN_w,200,0.0,58.25
+Qwen2.5-32B,open_weight,ReXVal | all | ncs,200,0.0,0.036994660564285346
+Qwen2.5-32B,open_weight,ReXVal | positive_only | TP_w,160,0.0,116.75
+Qwen2.5-32B,open_weight,ReXVal | positive_only | TP_pw,160,0.0,102.83333333333334
+Qwen2.5-32B,open_weight,ReXVal | positive_only | C,160,0.0,97.59166666666667
+Qwen2.5-32B,open_weight,ReXVal | positive_only | FP_w,160,0.0,39.75
+Qwen2.5-32B,open_weight,ReXVal | positive_only | FN_w,160,0.0,58.25
+Qwen2.5-32B,open_weight,ReXVal | positive_only | ncs,160,0.0,0.022506790841959657
+Qwen2.5-32B,open_weight,MR-RATE | all | TP_w,200,0.0,279.25
+Qwen2.5-32B,open_weight,MR-RATE | all | TP_pw,200,0.0,237.08333333333337
+Qwen2.5-32B,open_weight,MR-RATE | all | C,200,0.0,229.56666666666666
+Qwen2.5-32B,open_weight,MR-RATE | all | FP_w,200,0.0,190.75
+Qwen2.5-32B,open_weight,MR-RATE | all | FN_w,200,0.0,223.75
+Qwen2.5-32B,open_weight,MR-RATE | all | ncs,200,0.0,-0.25573573573536706
+Qwen2.5-32B,open_weight,MR-RATE | positive_only | TP_w,200,0.0,279.25
+Qwen2.5-32B,open_weight,MR-RATE | positive_only | TP_pw,200,0.0,237.08333333333337
+Qwen2.5-32B,open_weight,MR-RATE | positive_only | C,200,0.0,229.56666666666666
+Qwen2.5-32B,open_weight,MR-RATE | positive_only | FP_w,200,0.0,190.75
+Qwen2.5-32B,open_weight,MR-RATE | positive_only | FN_w,200,0.0,223.75
+Qwen2.5-32B,open_weight,MR-RATE | positive_only | ncs,200,0.0,-0.25573573573536706
+Qwen3-14B,open_weight,ReXVal | all | TP_w,200,0.0,120.25
+Qwen3-14B,open_weight,ReXVal | all | TP_pw,200,0.0,96.16666666666667
+Qwen3-14B,open_weight,ReXVal | all | C,200,0.0,90.01666666666667
+Qwen3-14B,open_weight,ReXVal | all | FP_w,200,0.0,25.5
+Qwen3-14B,open_weight,ReXVal | all | FN_w,200,0.0,38.75
+Qwen3-14B,open_weight,ReXVal | all | ncs,200,0.0,0.1729900632330281
+Qwen3-14B,open_weight,ReXVal | positive_only | TP_w,160,0.0,116.5
+Qwen3-14B,open_weight,ReXVal | positive_only | TP_pw,160,0.0,92.41666666666667
+Qwen3-14B,open_weight,ReXVal | positive_only | C,160,0.0,86.26666666666665
+Qwen3-14B,open_weight,ReXVal | positive_only | FP_w,160,0.0,25.25
+Qwen3-14B,open_weight,ReXVal | positive_only | FN_w,160,0.0,38.75
+Qwen3-14B,open_weight,ReXVal | positive_only | ncs,160,0.0,0.15743305632415092
+Qwen3-14B,open_weight,MR-RATE | all | TP_w,197,3.0,232.75
+Qwen3-14B,open_weight,MR-RATE | all | TP_pw,197,3.0,176.5
+Qwen3-14B,open_weight,MR-RATE | all | C,197,3.0,157.71309523809524
+Qwen3-14B,open_weight,MR-RATE | all | FP_w,197,3.0,213.0
+Qwen3-14B,open_weight,MR-RATE | all | FN_w,197,3.0,224.5
+Qwen3-14B,open_weight,MR-RATE | all | ncs,197,3.0,-0.3894069377092288
+Qwen3-14B,open_weight,MR-RATE | positive_only | TP_w,197,3.0,232.75
+Qwen3-14B,open_weight,MR-RATE | positive_only | TP_pw,197,3.0,176.5
+Qwen3-14B,open_weight,MR-RATE | positive_only | C,197,3.0,157.71309523809524
+Qwen3-14B,open_weight,MR-RATE | positive_only | FP_w,197,3.0,213.0
+Qwen3-14B,open_weight,MR-RATE | positive_only | FN_w,197,3.0,224.5
+Qwen3-14B,open_weight,MR-RATE | positive_only | ncs,197,3.0,-0.3894069377092288
+Qwen3-30B-A3B,open_weight,ReXVal | all | TP_w,199,1.0,128.25
+Qwen3-30B-A3B,open_weight,ReXVal | all | TP_pw,199,1.0,103.66666666666669
+Qwen3-30B-A3B,open_weight,ReXVal | all | C,199,1.0,96.94166666666666
+Qwen3-30B-A3B,open_weight,ReXVal | all | FP_w,199,1.0,19.75
+Qwen3-30B-A3B,open_weight,ReXVal | all | FN_w,199,1.0,43.25
+Qwen3-30B-A3B,open_weight,ReXVal | all | ncs,199,1.0,0.21263616557623033
+Qwen3-30B-A3B,open_weight,ReXVal | positive_only | TP_w,159,1.0,127.5
+Qwen3-30B-A3B,open_weight,ReXVal | positive_only | TP_pw,159,1.0,102.91666666666669
+Qwen3-30B-A3B,open_weight,ReXVal | positive_only | C,159,1.0,96.19166666666666
+Qwen3-30B-A3B,open_weight,ReXVal | positive_only | FP_w,159,1.0,19.75
+Qwen3-30B-A3B,open_weight,ReXVal | positive_only | FN_w,159,1.0,43.25
+Qwen3-30B-A3B,open_weight,ReXVal | positive_only | ncs,159,1.0,0.20953630796040498
+Qwen3-30B-A3B,open_weight,MR-RATE | all | TP_w,196,4.0,339.0
+Qwen3-30B-A3B,open_weight,MR-RATE | all | TP_pw,196,4.0,261.00000000000006
+Qwen3-30B-A3B,open_weight,MR-RATE | all | C,196,4.0,242.50416666666666
+Qwen3-30B-A3B,open_weight,MR-RATE | all | FP_w,196,4.0,150.0
+Qwen3-30B-A3B,open_weight,MR-RATE | all | FN_w,196,4.0,231.25
+Qwen3-30B-A3B,open_weight,MR-RATE | all | ncs,196,4.0,-0.16695591808376672
+Qwen3-30B-A3B,open_weight,MR-RATE | positive_only | TP_w,196,4.0,339.0
+Qwen3-30B-A3B,open_weight,MR-RATE | positive_only | TP_pw,196,4.0,261.00000000000006
+Qwen3-30B-A3B,open_weight,MR-RATE | positive_only | C,196,4.0,242.50416666666666
+Qwen3-30B-A3B,open_weight,MR-RATE | positive_only | FP_w,196,4.0,150.0
+Qwen3-30B-A3B,open_weight,MR-RATE | positive_only | FN_w,196,4.0,231.25
+Qwen3-30B-A3B,open_weight,MR-RATE | positive_only | ncs,196,4.0,-0.16695591808376672
+Qwen3-32B,open_weight,ReXVal | all | TP_w,200,0.0,128.0
+Qwen3-32B,open_weight,ReXVal | all | TP_pw,200,0.0,110.33333333333334
+Qwen3-32B,open_weight,ReXVal | all | C,200,0.0,101.475
+Qwen3-32B,open_weight,ReXVal | all | FP_w,200,0.0,45.75
+Qwen3-32B,open_weight,ReXVal | all | FN_w,200,0.0,72.5
+Qwen3-32B,open_weight,ReXVal | all | ncs,200,0.0,-0.032148900169074145
+Qwen3-32B,open_weight,ReXVal | positive_only | TP_w,160,0.0,123.75
+Qwen3-32B,open_weight,ReXVal | positive_only | TP_pw,160,0.0,106.08333333333334
+Qwen3-32B,open_weight,ReXVal | positive_only | C,160,0.0,97.225
+Qwen3-32B,open_weight,ReXVal | positive_only | FP_w,160,0.0,45.75
+Qwen3-32B,open_weight,ReXVal | positive_only | FN_w,160,0.0,72.5
+Qwen3-32B,open_weight,ReXVal | positive_only | ncs,160,0.0,-0.05027548209345613
+Qwen3-32B,open_weight,MR-RATE | all | TP_w,199,1.0,260.25
+Qwen3-32B,open_weight,MR-RATE | all | TP_pw,199,1.0,217.33333333333331
+Qwen3-32B,open_weight,MR-RATE | all | C,199,1.0,204.88888888888886
+Qwen3-32B,open_weight,MR-RATE | all | FP_w,199,1.0,241.0
+Qwen3-32B,open_weight,MR-RATE | all | FN_w,199,1.0,297.0
+Qwen3-32B,open_weight,MR-RATE | all | ncs,199,1.0,-0.4017120785045599
+Qwen3-32B,open_weight,MR-RATE | positive_only | TP_w,199,1.0,260.25
+Qwen3-32B,open_weight,MR-RATE | positive_only | TP_pw,199,1.0,217.33333333333331
+Qwen3-32B,open_weight,MR-RATE | positive_only | C,199,1.0,204.88888888888886
+Qwen3-32B,open_weight,MR-RATE | positive_only | FP_w,199,1.0,241.0
+Qwen3-32B,open_weight,MR-RATE | positive_only | FN_w,199,1.0,297.0
+Qwen3-32B,open_weight,MR-RATE | positive_only | ncs,199,1.0,-0.4017120785045599
+Qwen3.5-27B,open_weight,ReXVal | all | TP_w,200,0.0,111.75
+Qwen3.5-27B,open_weight,ReXVal | all | TP_pw,200,0.0,87.75
+Qwen3.5-27B,open_weight,ReXVal | all | C,200,0.0,79.29166666666666
+Qwen3.5-27B,open_weight,ReXVal | all | FP_w,200,0.0,34.0
+Qwen3.5-27B,open_weight,ReXVal | all | FN_w,200,0.0,55.0
+Qwen3.5-27B,open_weight,ReXVal | all | ncs,200,0.0,-0.006226650062235484
+Qwen3.5-27B,open_weight,ReXVal | positive_only | TP_w,160,0.0,111.75
+Qwen3.5-27B,open_weight,ReXVal | positive_only | TP_pw,160,0.0,87.75000000000001
+Qwen3.5-27B,open_weight,ReXVal | positive_only | C,160,0.0,79.29166666666666
+Qwen3.5-27B,open_weight,ReXVal | positive_only | FP_w,160,0.0,34.0
+Qwen3.5-27B,open_weight,ReXVal | positive_only | FN_w,160,0.0,55.0
+Qwen3.5-27B,open_weight,ReXVal | positive_only | ncs,160,0.0,-0.006226650062235413
+Qwen3.5-27B,open_weight,MR-RATE | all | TP_w,199,1.0,216.0
+Qwen3.5-27B,open_weight,MR-RATE | all | TP_pw,199,1.0,147.58333333333337
+Qwen3.5-27B,open_weight,MR-RATE | all | C,199,1.0,128.49603174603175
+Qwen3.5-27B,open_weight,MR-RATE | all | FP_w,199,1.0,274.5
+Qwen3.5-27B,open_weight,MR-RATE | all | FN_w,199,1.0,317.25
+Qwen3.5-27B,open_weight,MR-RATE | all | ncs,199,1.0,-0.5498813576801198
+Qwen3.5-27B,open_weight,MR-RATE | positive_only | TP_w,199,1.0,216.0
+Qwen3.5-27B,open_weight,MR-RATE | positive_only | TP_pw,199,1.0,147.58333333333337
+Qwen3.5-27B,open_weight,MR-RATE | positive_only | C,199,1.0,128.49603174603175
+Qwen3.5-27B,open_weight,MR-RATE | positive_only | FP_w,199,1.0,274.5
+Qwen3.5-27B,open_weight,MR-RATE | positive_only | FN_w,199,1.0,317.25
+Qwen3.5-27B,open_weight,MR-RATE | positive_only | ncs,199,1.0,-0.5498813576801198
+Qwen3.5-35B-A3B,open_weight,ReXVal | all | TP_w,200,0.0,136.75
+Qwen3.5-35B-A3B,open_weight,ReXVal | all | TP_pw,200,0.0,104.16666666666667
+Qwen3.5-35B-A3B,open_weight,ReXVal | all | C,200,0.0,96.4654761904762
+Qwen3.5-35B-A3B,open_weight,ReXVal | all | FP_w,200,0.0,39.5
+Qwen3.5-35B-A3B,open_weight,ReXVal | all | FN_w,200,0.0,55.5
+Qwen3.5-35B-A3B,open_weight,ReXVal | all | ncs,200,0.0,0.03955411722384948
+Qwen3.5-35B-A3B,open_weight,ReXVal | positive_only | TP_w,160,0.0,132.5
+Qwen3.5-35B-A3B,open_weight,ReXVal | positive_only | TP_pw,160,0.0,99.91666666666667
+Qwen3.5-35B-A3B,open_weight,ReXVal | positive_only | C,160,0.0,92.21547619047618
+Qwen3.5-35B-A3B,open_weight,ReXVal | positive_only | FP_w,160,0.0,39.5
+Qwen3.5-35B-A3B,open_weight,ReXVal | positive_only | FN_w,160,0.0,55.5
+Qwen3.5-35B-A3B,open_weight,ReXVal | positive_only | ncs,160,0.0,0.02161172161162664
+Qwen3.5-35B-A3B,open_weight,MR-RATE | all | TP_w,196,4.0,283.5
+Qwen3.5-35B-A3B,open_weight,MR-RATE | all | TP_pw,196,4.0,195.16666666666666
+Qwen3.5-35B-A3B,open_weight,MR-RATE | all | C,196,4.0,172.76320346320347
+Qwen3.5-35B-A3B,open_weight,MR-RATE | all | FP_w,196,4.0,260.75
+Qwen3.5-35B-A3B,open_weight,MR-RATE | all | FN_w,196,4.0,311.0
+Qwen3.5-35B-A3B,open_weight,MR-RATE | all | ncs,196,4.0,-0.4403195946599159
+Qwen3.5-35B-A3B,open_weight,MR-RATE | positive_only | TP_w,196,4.0,283.5
+Qwen3.5-35B-A3B,open_weight,MR-RATE | positive_only | TP_pw,196,4.0,195.16666666666666
+Qwen3.5-35B-A3B,open_weight,MR-RATE | positive_only | C,196,4.0,172.76320346320347
+Qwen3.5-35B-A3B,open_weight,MR-RATE | positive_only | FP_w,196,4.0,260.75
+Qwen3.5-35B-A3B,open_weight,MR-RATE | positive_only | FN_w,196,4.0,311.0
+Qwen3.5-35B-A3B,open_weight,MR-RATE | positive_only | ncs,196,4.0,-0.4403195946599159
+Qwen3.6-27B,open_weight,ReXVal | all | TP_w,200,0.0,109.75
+Qwen3.6-27B,open_weight,ReXVal | all | TP_pw,200,0.0,89.83333333333334
+Qwen3.6-27B,open_weight,ReXVal | all | C,200,0.0,83.89166666666667
+Qwen3.6-27B,open_weight,ReXVal | all | FP_w,200,0.0,31.75
+Qwen3.6-27B,open_weight,ReXVal | all | FN_w,200,0.0,49.0
+Qwen3.6-27B,open_weight,ReXVal | all | ncs,200,0.0,0.04768153980727381
+Qwen3.6-27B,open_weight,ReXVal | positive_only | TP_w,160,0.0,109.75
+Qwen3.6-27B,open_weight,ReXVal | positive_only | TP_pw,160,0.0,89.83333333333333
+Qwen3.6-27B,open_weight,ReXVal | positive_only | C,160,0.0,83.89166666666665
+Qwen3.6-27B,open_weight,ReXVal | positive_only | FP_w,160,0.0,31.75
+Qwen3.6-27B,open_weight,ReXVal | positive_only | FN_w,160,0.0,49.0
+Qwen3.6-27B,open_weight,ReXVal | positive_only | ncs,160,0.0,0.04768153980727374
+Qwen3.6-27B,open_weight,MR-RATE | all | TP_w,199,1.0,196.25
+Qwen3.6-27B,open_weight,MR-RATE | all | TP_pw,199,1.0,144.66666666666669
+Qwen3.6-27B,open_weight,MR-RATE | all | C,199,1.0,129.6940476190476
+Qwen3.6-27B,open_weight,MR-RATE | all | FP_w,199,1.0,245.5
+Qwen3.6-27B,open_weight,MR-RATE | all | FN_w,199,1.0,277.25
+Qwen3.6-27B,open_weight,MR-RATE | all | ncs,199,1.0,-0.52584608252129
+Qwen3.6-27B,open_weight,MR-RATE | positive_only | TP_w,199,1.0,196.25
+Qwen3.6-27B,open_weight,MR-RATE | positive_only | TP_pw,199,1.0,144.66666666666669
+Qwen3.6-27B,open_weight,MR-RATE | positive_only | C,199,1.0,129.6940476190476
+Qwen3.6-27B,open_weight,MR-RATE | positive_only | FP_w,199,1.0,245.5
+Qwen3.6-27B,open_weight,MR-RATE | positive_only | FN_w,199,1.0,277.25
+Qwen3.6-27B,open_weight,MR-RATE | positive_only | ncs,199,1.0,-0.52584608252129
+Qwen3.6-35B-A3B,open_weight,ReXVal | all | TP_w,200,0.0,130.25
+Qwen3.6-35B-A3B,open_weight,ReXVal | all | TP_pw,200,0.0,108.91666666666666
+Qwen3.6-35B-A3B,open_weight,ReXVal | all | C,200,0.0,103.99404761904762
+Qwen3.6-35B-A3B,open_weight,ReXVal | all | FP_w,200,0.0,32.5
+Qwen3.6-35B-A3B,open_weight,ReXVal | all | FN_w,200,0.0,57.75
+Qwen3.6-35B-A3B,open_weight,ReXVal | all | ncs,200,0.0,0.0846560846557007
+Qwen3.6-35B-A3B,open_weight,ReXVal | positive_only | TP_w,160,0.0,124.25
+Qwen3.6-35B-A3B,open_weight,ReXVal | positive_only | TP_pw,160,0.0,102.91666666666667
+Qwen3.6-35B-A3B,open_weight,ReXVal | positive_only | C,160,0.0,97.99404761904762
+Qwen3.6-35B-A3B,open_weight,ReXVal | positive_only | FP_w,160,0.0,32.5
+Qwen3.6-35B-A3B,open_weight,ReXVal | positive_only | FN_w,160,0.0,57.75
+Qwen3.6-35B-A3B,open_weight,ReXVal | positive_only | ncs,160,0.0,0.059052059051783776
+Qwen3.6-35B-A3B,open_weight,MR-RATE | all | TP_w,199,1.0,191.25
+Qwen3.6-35B-A3B,open_weight,MR-RATE | all | TP_pw,199,1.0,137.08333333333331
+Qwen3.6-35B-A3B,open_weight,MR-RATE | all | C,199,1.0,124.37619047619047
+Qwen3.6-35B-A3B,open_weight,MR-RATE | all | FP_w,199,1.0,147.0
+Qwen3.6-35B-A3B,open_weight,MR-RATE | all | FN_w,199,1.0,209.25
+Qwen3.6-35B-A3B,open_weight,MR-RATE | all | ncs,199,1.0,-0.40030441400231304
+Qwen3.6-35B-A3B,open_weight,MR-RATE | positive_only | TP_w,199,1.0,191.25
+Qwen3.6-35B-A3B,open_weight,MR-RATE | positive_only | TP_pw,199,1.0,137.08333333333331
+Qwen3.6-35B-A3B,open_weight,MR-RATE | positive_only | C,199,1.0,124.37619047619047
+Qwen3.6-35B-A3B,open_weight,MR-RATE | positive_only | FP_w,199,1.0,147.0
+Qwen3.6-35B-A3B,open_weight,MR-RATE | positive_only | FN_w,199,1.0,209.25
+Qwen3.6-35B-A3B,open_weight,MR-RATE | positive_only | ncs,199,1.0,-0.40030441400231304
+Qwen3.8-27B,open_weight,ReXVal | all | TP_w,200,0.0,113.5
+Qwen3.8-27B,open_weight,ReXVal | all | TP_pw,200,0.0,94.91666666666667
+Qwen3.8-27B,open_weight,ReXVal | all | C,200,0.0,90.10833333333333
+Qwen3.8-27B,open_weight,ReXVal | all | FP_w,200,0.0,35.5
+Qwen3.8-27B,open_weight,ReXVal | all | FN_w,200,0.0,48.5
+Qwen3.8-27B,open_weight,ReXVal | all | ncs,200,0.0,0.05527426160309568
+Qwen3.8-27B,open_weight,ReXVal | positive_only | TP_w,160,0.0,113.0
+Qwen3.8-27B,open_weight,ReXVal | positive_only | TP_pw,160,0.0,94.41666666666667
+Qwen3.8-27B,open_weight,ReXVal | positive_only | C,160,0.0,89.60833333333333
+Qwen3.8-27B,open_weight,ReXVal | positive_only | FP_w,160,0.0,35.5
+Qwen3.8-27B,open_weight,ReXVal | positive_only | FN_w,160,0.0,48.5
+Qwen3.8-27B,open_weight,ReXVal | positive_only | ncs,160,0.0,0.05287648054118678
+Qwen3.8-27B,open_weight,MR-RATE | all | TP_w,200,0.0,225.25
+Qwen3.8-27B,open_weight,MR-RATE | all | TP_pw,200,0.0,169.5
+Qwen3.8-27B,open_weight,MR-RATE | all | C,200,0.0,162.525
+Qwen3.8-27B,open_weight,MR-RATE | all | FP_w,200,0.0,273.75
+Qwen3.8-27B,open_weight,MR-RATE | all | FN_w,200,0.0,317.0
+Qwen3.8-27B,open_weight,MR-RATE | all | ncs,200,0.0,-0.5162377450974066
+Qwen3.8-27B,open_weight,MR-RATE | positive_only | TP_w,200,0.0,225.25
+Qwen3.8-27B,open_weight,MR-RATE | positive_only | TP_pw,200,0.0,169.5
+Qwen3.8-27B,open_weight,MR-RATE | positive_only | C,200,0.0,162.525
+Qwen3.8-27B,open_weight,MR-RATE | positive_only | FP_w,200,0.0,273.75
+Qwen3.8-27B,open_weight,MR-RATE | positive_only | FN_w,200,0.0,317.0
+Qwen3.8-27B,open_weight,MR-RATE | positive_only | ncs,200,0.0,-0.5162377450974066
+gemma-3-12b,open_weight,ReXVal | all | TP_w,200,0.0,140.5
+gemma-3-12b,open_weight,ReXVal | all | TP_pw,200,0.0,136.91666666666669
+gemma-3-12b,open_weight,ReXVal | all | C,200,0.0,135.33333333333331
+gemma-3-12b,open_weight,ReXVal | all | FP_w,200,0.0,20.75
+gemma-3-12b,open_weight,ReXVal | all | FN_w,200,0.0,35.75
+gemma-3-12b,open_weight,ReXVal | all | ncs,200,0.0,0.40820642977796184
+gemma-3-12b,open_weight,ReXVal | positive_only | TP_w,160,0.0,130.25
+gemma-3-12b,open_weight,ReXVal | positive_only | TP_pw,160,0.0,126.66666666666667
+gemma-3-12b,open_weight,ReXVal | positive_only | C,160,0.0,125.08333333333333
+gemma-3-12b,open_weight,ReXVal | positive_only | FP_w,160,0.0,20.75
+gemma-3-12b,open_weight,ReXVal | positive_only | FN_w,160,0.0,35.75
+gemma-3-12b,open_weight,ReXVal | positive_only | ncs,160,0.0,0.3757251227110627
+gemma-3-12b,open_weight,MR-RATE | all | TP_w,195,5.0,458.25
+gemma-3-12b,open_weight,MR-RATE | all | TP_pw,195,5.0,451.4166666666667
+gemma-3-12b,open_weight,MR-RATE | all | C,195,5.0,449.16666666666663
+gemma-3-12b,open_weight,MR-RATE | all | FP_w,195,5.0,194.75
+gemma-3-12b,open_weight,MR-RATE | all | FN_w,195,5.0,261.0
+gemma-3-12b,open_weight,MR-RATE | all | ncs,195,5.0,-0.004741064916114413
+gemma-3-12b,open_weight,MR-RATE | positive_only | TP_w,195,5.0,458.25
+gemma-3-12b,open_weight,MR-RATE | positive_only | TP_pw,195,5.0,451.4166666666667
+gemma-3-12b,open_weight,MR-RATE | positive_only | C,195,5.0,449.16666666666663
+gemma-3-12b,open_weight,MR-RATE | positive_only | FP_w,195,5.0,194.75
+gemma-3-12b,open_weight,MR-RATE | positive_only | FN_w,195,5.0,261.0
+gemma-3-12b,open_weight,MR-RATE | positive_only | ncs,195,5.0,-0.004741064916114413
+gemma-3-27b,open_weight,ReXVal | all | TP_w,200,0.0,106.0
+gemma-3-27b,open_weight,ReXVal | all | TP_pw,200,0.0,91.5
+gemma-3-27b,open_weight,ReXVal | all | C,200,0.0,87.33571428571429
+gemma-3-27b,open_weight,ReXVal | all | FP_w,200,0.0,46.25
+gemma-3-27b,open_weight,ReXVal | all | FN_w,200,0.0,69.5
+gemma-3-27b,open_weight,ReXVal | all | ncs,200,0.0,-0.10935738444144597
+gemma-3-27b,open_weight,ReXVal | positive_only | TP_w,160,0.0,102.0
+gemma-3-27b,open_weight,ReXVal | positive_only | TP_pw,160,0.0,87.5
+gemma-3-27b,open_weight,ReXVal | positive_only | C,160,0.0,83.33571428571429
+gemma-3-27b,open_weight,ReXVal | positive_only | FP_w,160,0.0,46.25
+gemma-3-27b,open_weight,ReXVal | positive_only | FN_w,160,0.0,69.5
+gemma-3-27b,open_weight,ReXVal | positive_only | ncs,160,0.0,-0.12973593570548916
+gemma-3-27b,open_weight,MR-RATE | all | TP_w,199,1.0,218.5
+gemma-3-27b,open_weight,MR-RATE | all | TP_pw,199,1.0,178.58333333333337
+gemma-3-27b,open_weight,MR-RATE | all | C,199,1.0,176.2833333333333
+gemma-3-27b,open_weight,MR-RATE | all | FP_w,199,1.0,245.5
+gemma-3-27b,open_weight,MR-RATE | all | FN_w,199,1.0,342.25
+gemma-3-27b,open_weight,MR-RATE | all | ncs,199,1.0,-0.5074935400510501
+gemma-3-27b,open_weight,MR-RATE | positive_only | TP_w,199,1.0,218.5
+gemma-3-27b,open_weight,MR-RATE | positive_only | TP_pw,199,1.0,178.58333333333337
+gemma-3-27b,open_weight,MR-RATE | positive_only | C,199,1.0,176.2833333333333
+gemma-3-27b,open_weight,MR-RATE | positive_only | FP_w,199,1.0,245.5
+gemma-3-27b,open_weight,MR-RATE | positive_only | FN_w,199,1.0,342.25
+gemma-3-27b,open_weight,MR-RATE | positive_only | ncs,199,1.0,-0.5074935400510501
+gemma-4-12B,open_weight,ReXVal | all | TP_w,200,0.0,118.75
+gemma-4-12B,open_weight,ReXVal | all | TP_pw,200,0.0,103.00000000000001
+gemma-4-12B,open_weight,ReXVal | all | C,200,0.0,96.80833333333334
+gemma-4-12B,open_weight,ReXVal | all | FP_w,200,0.0,36.0
+gemma-4-12B,open_weight,ReXVal | all | FN_w,200,0.0,46.25
+gemma-4-12B,open_weight,ReXVal | all | ncs,200,0.0,0.10323383084525761
+gemma-4-12B,open_weight,ReXVal | positive_only | TP_w,160,0.0,114.25
+gemma-4-12B,open_weight,ReXVal | positive_only | TP_pw,160,0.0,98.5
+gemma-4-12B,open_weight,ReXVal | positive_only | C,160,0.0,92.30833333333334
+gemma-4-12B,open_weight,ReXVal | positive_only | FP_w,160,0.0,36.0
+gemma-4-12B,open_weight,ReXVal | positive_only | FN_w,160,0.0,46.25
+gemma-4-12B,open_weight,ReXVal | positive_only | ncs,160,0.0,0.08269720101739086
+gemma-4-12B,open_weight,MR-RATE | all | TP_w,199,1.0,180.75
+gemma-4-12B,open_weight,MR-RATE | all | TP_pw,199,1.0,147.66666666666669
+gemma-4-12B,open_weight,MR-RATE | all | C,199,1.0,133.00833333333333
+gemma-4-12B,open_weight,MR-RATE | all | FP_w,199,1.0,189.5
+gemma-4-12B,open_weight,MR-RATE | all | FN_w,199,1.0,271.75
+gemma-4-12B,open_weight,MR-RATE | all | ncs,199,1.0,-0.4884475597084811
+gemma-4-12B,open_weight,MR-RATE | positive_only | TP_w,199,1.0,180.75
+gemma-4-12B,open_weight,MR-RATE | positive_only | TP_pw,199,1.0,147.66666666666669
+gemma-4-12B,open_weight,MR-RATE | positive_only | C,199,1.0,133.00833333333333
+gemma-4-12B,open_weight,MR-RATE | positive_only | FP_w,199,1.0,189.5
+gemma-4-12B,open_weight,MR-RATE | positive_only | FN_w,199,1.0,271.75
+gemma-4-12B,open_weight,MR-RATE | positive_only | ncs,199,1.0,-0.4884475597084811
+gemma-4-26B-A4B,open_weight,ReXVal | all | TP_w,200,0.0,105.25
+gemma-4-26B-A4B,open_weight,ReXVal | all | TP_pw,200,0.0,87.41666666666669
+gemma-4-26B-A4B,open_weight,ReXVal | all | C,200,0.0,80.05000000000001
+gemma-4-26B-A4B,open_weight,ReXVal | all | FP_w,200,0.0,35.25
+gemma-4-26B-A4B,open_weight,ReXVal | all | FN_w,200,0.0,46.75
+gemma-4-26B-A4B,open_weight,ReXVal | all | ncs,200,0.0,0.02892745883384651
+gemma-4-26B-A4B,open_weight,ReXVal | positive_only | TP_w,160,0.0,104.0
+gemma-4-26B-A4B,open_weight,ReXVal | positive_only | TP_pw,160,0.0,86.16666666666667
+gemma-4-26B-A4B,open_weight,ReXVal | positive_only | C,160,0.0,78.8
+gemma-4-26B-A4B,open_weight,ReXVal | positive_only | FP_w,160,0.0,35.25
+gemma-4-26B-A4B,open_weight,ReXVal | positive_only | FN_w,160,0.0,46.75
+gemma-4-26B-A4B,open_weight,ReXVal | positive_only | ncs,160,0.0,0.02240143369163586
+gemma-4-26B-A4B,open_weight,MR-RATE | all | TP_w,200,0.0,155.25
+gemma-4-26B-A4B,open_weight,MR-RATE | all | TP_pw,200,0.0,119.41666666666669
+gemma-4-26B-A4B,open_weight,MR-RATE | all | C,200,0.0,107.6
+gemma-4-26B-A4B,open_weight,MR-RATE | all | FP_w,200,0.0,227.25
+gemma-4-26B-A4B,open_weight,MR-RATE | all | FN_w,200,0.0,279.75
+gemma-4-26B-A4B,open_weight,MR-RATE | all | ncs,200,0.0,-0.5852522964631908
+gemma-4-26B-A4B,open_weight,MR-RATE | positive_only | TP_w,200,0.0,155.25
+gemma-4-26B-A4B,open_weight,MR-RATE | positive_only | TP_pw,200,0.0,119.41666666666669
+gemma-4-26B-A4B,open_weight,MR-RATE | positive_only | C,200,0.0,107.6
+gemma-4-26B-A4B,open_weight,MR-RATE | positive_only | FP_w,200,0.0,227.25
+gemma-4-26B-A4B,open_weight,MR-RATE | positive_only | FN_w,200,0.0,279.75
+gemma-4-26B-A4B,open_weight,MR-RATE | positive_only | ncs,200,0.0,-0.5852522964631908
+gemma-4-31B,open_weight,ReXVal | all | TP_w,200,0.0,125.5
+gemma-4-31B,open_weight,ReXVal | all | TP_pw,200,0.0,102.08333333333334
+gemma-4-31B,open_weight,ReXVal | all | C,200,0.0,95.02738095238095
+gemma-4-31B,open_weight,ReXVal | all | FP_w,200,0.0,34.0
+gemma-4-31B,open_weight,ReXVal | all | FN_w,200,0.0,49.0
+gemma-4-31B,open_weight,ReXVal | all | ncs,200,0.0,0.09152677857669936
+gemma-4-31B,open_weight,ReXVal | positive_only | TP_w,160,0.0,125.5
+gemma-4-31B,open_weight,ReXVal | positive_only | TP_pw,160,0.0,102.08333333333334
+gemma-4-31B,open_weight,ReXVal | positive_only | C,160,0.0,95.02738095238095
+gemma-4-31B,open_weight,ReXVal | positive_only | FP_w,160,0.0,34.0
+gemma-4-31B,open_weight,ReXVal | positive_only | FN_w,160,0.0,49.0
+gemma-4-31B,open_weight,ReXVal | positive_only | ncs,160,0.0,0.09152677857669936
+gemma-4-31B,open_weight,MR-RATE | all | TP_w,199,1.0,207.25
+gemma-4-31B,open_weight,MR-RATE | all | TP_pw,199,1.0,144.75
+gemma-4-31B,open_weight,MR-RATE | all | C,199,1.0,139.55416666666667
+gemma-4-31B,open_weight,MR-RATE | all | FP_w,199,1.0,220.5
+gemma-4-31B,open_weight,MR-RATE | all | FN_w,199,1.0,308.75
+gemma-4-31B,open_weight,MR-RATE | all | ncs,199,1.0,-0.5220638153421289
+gemma-4-31B,open_weight,MR-RATE | positive_only | TP_w,199,1.0,207.25
+gemma-4-31B,open_weight,MR-RATE | positive_only | TP_pw,199,1.0,144.75
+gemma-4-31B,open_weight,MR-RATE | positive_only | C,199,1.0,139.55416666666667
+gemma-4-31B,open_weight,MR-RATE | positive_only | FP_w,199,1.0,220.5
+gemma-4-31B,open_weight,MR-RATE | positive_only | FN_w,199,1.0,308.75
+gemma-4-31B,open_weight,MR-RATE | positive_only | ncs,199,1.0,-0.5220638153421289
+granite-4.1-30b,open_weight,ReXVal | all | TP_w,200,0.0,95.75
+granite-4.1-30b,open_weight,ReXVal | all | TP_pw,200,0.0,83.00000000000001
+granite-4.1-30b,open_weight,ReXVal | all | C,200,0.0,77.74166666666666
+granite-4.1-30b,open_weight,ReXVal | all | FP_w,200,0.0,37.5
+granite-4.1-30b,open_weight,ReXVal | all | FN_w,200,0.0,50.0
+granite-4.1-30b,open_weight,ReXVal | all | ncs,200,0.0,-0.024556616643794976
+granite-4.1-30b,open_weight,ReXVal | positive_only | TP_w,160,0.0,94.75
+granite-4.1-30b,open_weight,ReXVal | positive_only | TP_pw,160,0.0,82.0
+granite-4.1-30b,open_weight,ReXVal | positive_only | C,160,0.0,76.74166666666667
+granite-4.1-30b,open_weight,ReXVal | positive_only | FP_w,160,0.0,37.5
+granite-4.1-30b,open_weight,ReXVal | positive_only | FN_w,160,0.0,50.0
+granite-4.1-30b,open_weight,ReXVal | positive_only | ncs,160,0.0,-0.030178326474457184
+granite-4.1-30b,open_weight,MR-RATE | all | TP_w,199,1.0,222.5
+granite-4.1-30b,open_weight,MR-RATE | all | TP_pw,199,1.0,173.25
+granite-4.1-30b,open_weight,MR-RATE | all | C,199,1.0,162.51309523809522
+granite-4.1-30b,open_weight,MR-RATE | all | FP_w,199,1.0,209.75
+granite-4.1-30b,open_weight,MR-RATE | all | FN_w,199,1.0,236.25
+granite-4.1-30b,open_weight,MR-RATE | all | ncs,199,1.0,-0.40800299177201493
+granite-4.1-30b,open_weight,MR-RATE | positive_only | TP_w,199,1.0,222.5
+granite-4.1-30b,open_weight,MR-RATE | positive_only | TP_pw,199,1.0,173.25
+granite-4.1-30b,open_weight,MR-RATE | positive_only | C,199,1.0,162.51309523809522
+granite-4.1-30b,open_weight,MR-RATE | positive_only | FP_w,199,1.0,209.75
+granite-4.1-30b,open_weight,MR-RATE | positive_only | FN_w,199,1.0,236.25
+granite-4.1-30b,open_weight,MR-RATE | positive_only | ncs,199,1.0,-0.40800299177201493
+granite-4.2-30b,open_weight,ReXVal | all | TP_w,200,0.0,118.0
+granite-4.2-30b,open_weight,ReXVal | all | TP_pw,200,0.0,92.0
+granite-4.2-30b,open_weight,ReXVal | all | C,200,0.0,84.76071428571427
+granite-4.2-30b,open_weight,ReXVal | all | FP_w,200,0.0,28.75
+granite-4.2-30b,open_weight,ReXVal | all | FN_w,200,0.0,38.75
+granite-4.2-30b,open_weight,ReXVal | all | ncs,200,0.0,0.13207547169740122
+granite-4.2-30b,open_weight,ReXVal | positive_only | TP_w,160,0.0,118.0
+granite-4.2-30b,open_weight,ReXVal | positive_only | TP_pw,160,0.0,92.0
+granite-4.2-30b,open_weight,ReXVal | positive_only | C,160,0.0,84.76071428571429
+granite-4.2-30b,open_weight,ReXVal | positive_only | FP_w,160,0.0,28.75
+granite-4.2-30b,open_weight,ReXVal | positive_only | FN_w,160,0.0,38.75
+granite-4.2-30b,open_weight,ReXVal | positive_only | ncs,160,0.0,0.13207547169740122
+granite-4.2-30b,open_weight,MR-RATE | all | TP_w,194,6.0,305.5
+granite-4.2-30b,open_weight,MR-RATE | all | TP_pw,194,6.0,219.0
+granite-4.2-30b,open_weight,MR-RATE | all | C,194,6.0,200.84642857142856
+granite-4.2-30b,open_weight,MR-RATE | all | FP_w,194,6.0,183.75
+granite-4.2-30b,open_weight,MR-RATE | all | FN_w,194,6.0,214.75
+granite-4.2-30b,open_weight,MR-RATE | all | ncs,194,6.0,-0.25497159090872873
+granite-4.2-30b,open_weight,MR-RATE | positive_only | TP_w,194,6.0,305.5
+granite-4.2-30b,open_weight,MR-RATE | positive_only | TP_pw,194,6.0,219.0
+granite-4.2-30b,open_weight,MR-RATE | positive_only | C,194,6.0,200.84642857142856
+granite-4.2-30b,open_weight,MR-RATE | positive_only | FP_w,194,6.0,183.75
+granite-4.2-30b,open_weight,MR-RATE | positive_only | FN_w,194,6.0,214.75
+granite-4.2-30b,open_weight,MR-RATE | positive_only | ncs,194,6.0,-0.25497159090872873
+medgemma-27b,open_weight,ReXVal | all | TP_w,200,0.0,106.5
+medgemma-27b,open_weight,ReXVal | all | TP_pw,200,0.0,96.16666666666667
+medgemma-27b,open_weight,ReXVal | all | C,200,0.0,92.59166666666667
+medgemma-27b,open_weight,ReXVal | all | FP_w,200,0.0,39.5
+medgemma-27b,open_weight,ReXVal | all | FN_w,200,0.0,63.25
+medgemma-27b,open_weight,ReXVal | all | ncs,200,0.0,-0.03146156909582732
+medgemma-27b,open_weight,ReXVal | positive_only | TP_w,160,0.0,101.25
+medgemma-27b,open_weight,ReXVal | positive_only | TP_pw,160,0.0,90.91666666666666
+medgemma-27b,open_weight,ReXVal | positive_only | C,160,0.0,87.34166666666667
+medgemma-27b,open_weight,ReXVal | positive_only | FP_w,160,0.0,39.5
+medgemma-27b,open_weight,ReXVal | positive_only | FN_w,160,0.0,63.25
+medgemma-27b,open_weight,ReXVal | positive_only | ncs,160,0.0,-0.05800653594742812
+medgemma-27b,open_weight,MR-RATE | all | TP_w,196,4.0,278.25
+medgemma-27b,open_weight,MR-RATE | all | TP_pw,196,4.0,228.0
+medgemma-27b,open_weight,MR-RATE | all | C,196,4.0,210.72204184704185
+medgemma-27b,open_weight,MR-RATE | all | FP_w,196,4.0,261.5
+medgemma-27b,open_weight,MR-RATE | all | FN_w,196,4.0,286.25
+medgemma-27b,open_weight,MR-RATE | all | ncs,196,4.0,-0.3871065375297977
+medgemma-27b,open_weight,MR-RATE | positive_only | TP_w,196,4.0,278.25
+medgemma-27b,open_weight,MR-RATE | positive_only | TP_pw,196,4.0,228.0
+medgemma-27b,open_weight,MR-RATE | positive_only | C,196,4.0,210.72204184704185
+medgemma-27b,open_weight,MR-RATE | positive_only | FP_w,196,4.0,261.5
+medgemma-27b,open_weight,MR-RATE | positive_only | FN_w,196,4.0,286.25
+medgemma-27b,open_weight,MR-RATE | positive_only | ncs,196,4.0,-0.3871065375297977
+medgemma-27b-text,open_weight,ReXVal | all | TP_w,200,0.0,113.25
+medgemma-27b-text,open_weight,ReXVal | all | TP_pw,200,0.0,94.83333333333334
+medgemma-27b-text,open_weight,ReXVal | all | C,200,0.0,89.625
+medgemma-27b-text,open_weight,ReXVal | all | FP_w,200,0.0,42.75
+medgemma-27b-text,open_weight,ReXVal | all | FN_w,200,0.0,64.5
+medgemma-27b-text,open_weight,ReXVal | all | ncs,200,0.0,-0.05631141345401518
+medgemma-27b-text,open_weight,ReXVal | positive_only | TP_w,160,0.0,106.75
+medgemma-27b-text,open_weight,ReXVal | positive_only | TP_pw,160,0.0,88.33333333333334
+medgemma-27b-text,open_weight,ReXVal | positive_only | C,160,0.0,83.125
+medgemma-27b-text,open_weight,ReXVal | positive_only | FP_w,160,0.0,42.75
+medgemma-27b-text,open_weight,ReXVal | positive_only | FN_w,160,0.0,64.5
+medgemma-27b-text,open_weight,ReXVal | positive_only | ncs,160,0.0,-0.08839563862887038
+medgemma-27b-text,open_weight,MR-RATE | all | TP_w,197,3.0,259.25
+medgemma-27b-text,open_weight,MR-RATE | all | TP_pw,197,3.0,211.0
+medgemma-27b-text,open_weight,MR-RATE | all | C,197,3.0,201.51872849372847
+medgemma-27b-text,open_weight,MR-RATE | all | FP_w,197,3.0,309.5
+medgemma-27b-text,open_weight,MR-RATE | all | FN_w,197,3.0,393.5
+medgemma-27b-text,open_weight,MR-RATE | all | ncs,197,3.0,-0.5113016367882449
+medgemma-27b-text,open_weight,MR-RATE | positive_only | TP_w,197,3.0,259.25
+medgemma-27b-text,open_weight,MR-RATE | positive_only | TP_pw,197,3.0,211.0
+medgemma-27b-text,open_weight,MR-RATE | positive_only | C,197,3.0,201.51872849372847
+medgemma-27b-text,open_weight,MR-RATE | positive_only | FP_w,197,3.0,309.5
+medgemma-27b-text,open_weight,MR-RATE | positive_only | FN_w,197,3.0,393.5
+medgemma-27b-text,open_weight,MR-RATE | positive_only | ncs,197,3.0,-0.5113016367882449
+phi-4,open_weight,ReXVal | all | TP_w,200,0.0,112.25
+phi-4,open_weight,ReXVal | all | TP_pw,200,0.0,99.5
+phi-4,open_weight,ReXVal | all | C,200,0.0,94.20833333333333
+phi-4,open_weight,ReXVal | all | FP_w,200,0.0,42.25
+phi-4,open_weight,ReXVal | all | FN_w,200,0.0,58.0
+phi-4,open_weight,ReXVal | all | ncs,200,0.0,-0.0035294117646892734
+phi-4,open_weight,ReXVal | positive_only | TP_w,160,0.0,103.75
+phi-4,open_weight,ReXVal | positive_only | TP_pw,160,0.0,91.25
+phi-4,open_weight,ReXVal | positive_only | C,160,0.0,86.125
+phi-4,open_weight,ReXVal | positive_only | FP_w,160,0.0,41.75
+phi-4,open_weight,ReXVal | positive_only | FN_w,160,0.0,58.0
+phi-4,open_weight,ReXVal | positive_only | ncs,160,0.0,-0.041769041768836515
+phi-4,open_weight,MR-RATE | all | TP_w,200,0.0,282.0
+phi-4,open_weight,MR-RATE | all | TP_pw,200,0.0,227.83333333333334
+phi-4,open_weight,MR-RATE | all | C,200,0.0,214.2547619047619
+phi-4,open_weight,MR-RATE | all | FP_w,200,0.0,192.0
+phi-4,open_weight,MR-RATE | all | FN_w,200,0.0,322.0
+phi-4,open_weight,MR-RATE | all | ncs,200,0.0,-0.3595058626461145
+phi-4,open_weight,MR-RATE | positive_only | TP_w,200,0.0,282.0
+phi-4,open_weight,MR-RATE | positive_only | TP_pw,200,0.0,227.83333333333334
+phi-4,open_weight,MR-RATE | positive_only | C,200,0.0,214.2547619047619
+phi-4,open_weight,MR-RATE | positive_only | FP_w,200,0.0,192.0
+phi-4,open_weight,MR-RATE | positive_only | FN_w,200,0.0,322.0
+phi-4,open_weight,MR-RATE | positive_only | ncs,200,0.0,-0.3595058626461145
+medgemma-4b-crimson,fine_tuned,ReXVal | all | TP_w,200,0.0,110.5
+medgemma-4b-crimson,fine_tuned,ReXVal | all | TP_pw,200,0.0,83.08333333333334
+medgemma-4b-crimson,fine_tuned,ReXVal | all | C,200,0.0,78.69285714285714
+medgemma-4b-crimson,fine_tuned,ReXVal | all | FP_w,200,0.0,37.25
+medgemma-4b-crimson,fine_tuned,ReXVal | all | FN_w,200,0.0,57.0
+medgemma-4b-crimson,fine_tuned,ReXVal | all | ncs,200,0.0,-0.05453805453778813
+medgemma-4b-crimson,fine_tuned,ReXVal | positive_only | TP_w,160,0.0,110.5
+medgemma-4b-crimson,fine_tuned,ReXVal | positive_only | TP_pw,160,0.0,83.08333333333334
+medgemma-4b-crimson,fine_tuned,ReXVal | positive_only | C,160,0.0,78.69285714285714
+medgemma-4b-crimson,fine_tuned,ReXVal | positive_only | FP_w,160,0.0,37.25
+medgemma-4b-crimson,fine_tuned,ReXVal | positive_only | FN_w,160,0.0,57.0
+medgemma-4b-crimson,fine_tuned,ReXVal | positive_only | ncs,160,0.0,-0.05453805453778813
+medgemma-4b-crimson,fine_tuned,MR-RATE | all | TP_w,195,5.0,209.75
+medgemma-4b-crimson,fine_tuned,MR-RATE | all | TP_pw,195,5.0,110.58333333333334
+medgemma-4b-crimson,fine_tuned,MR-RATE | all | C,195,5.0,118.83950439407337
+medgemma-4b-crimson,fine_tuned,MR-RATE | all | FP_w,195,5.0,201.0
+medgemma-4b-crimson,fine_tuned,MR-RATE | all | FN_w,195,5.0,246.25
+medgemma-4b-crimson,fine_tuned,MR-RATE | all | ncs,195,5.0,-0.5124302384568558
+medgemma-4b-crimson,fine_tuned,MR-RATE | positive_only | TP_w,195,5.0,209.75
+medgemma-4b-crimson,fine_tuned,MR-RATE | positive_only | TP_pw,195,5.0,110.58333333333334
+medgemma-4b-crimson,fine_tuned,MR-RATE | positive_only | C,195,5.0,118.83950439407337
+medgemma-4b-crimson,fine_tuned,MR-RATE | positive_only | FP_w,195,5.0,201.0
+medgemma-4b-crimson,fine_tuned,MR-RATE | positive_only | FN_w,195,5.0,246.25
+medgemma-4b-crimson,fine_tuned,MR-RATE | positive_only | ncs,195,5.0,-0.5124302384568558
